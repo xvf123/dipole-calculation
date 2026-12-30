@@ -2,7 +2,7 @@
 
 MATLAB code for computing the electronic, ionic, and total electric dipole moments of a periodic cell from an XSF charge-density grid. The sample is a PWmat calculation of water in a vacuum box.
 
-> **Status:** research code accompanying a manuscript in preparation. Please keep the repository private until the manuscript/group IP review is complete. No license has been chosen yet; add a `LICENSE` before making the repository public.
+> **Status:** .
 
 ## Repository layout
 
